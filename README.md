@@ -8,6 +8,9 @@ Pretraining code for LucaCell.
 LucaCellTasks/         
 Code for downstream tasks and evaluation.         
 
+cellxgene/
+Code for preprocessing cellxgene datasets for pre-training
+
 data/         
 Directory for raw data used in downstream tasks. The data should be downloaded from Zenodo:          
 https://zenodo.org/records/22073984      
